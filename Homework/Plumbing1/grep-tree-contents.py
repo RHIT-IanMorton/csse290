@@ -27,6 +27,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 def cat(sha:str):
+    result = ""
     try:
         result = subprocess.run(
             ["git", "cat-file", "-p", sha],
@@ -36,6 +37,7 @@ def cat(sha:str):
         return result.stdout
     except subprocess.CalledProcessError as e:
         print("Command failed with error: ", e.stderr)
+    return result
 
 
 def grep(sha:str, search:str):

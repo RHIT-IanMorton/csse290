@@ -1,0 +1,46 @@
+mortonip@mortonip:~/classes/csse290/Homework/Plumbing2/js-parsons > ../alternate-history.py -t 4a218e805a4b cafd0d12 e6ab292b -o alternative-history-branch
+Created branch: alternative-history-branch
+Commit chain: 4da1dd4f -> ef6b1a81 -> 2379944a
+Tree chain: 4a218e805a4b -> cafd0d12 -> e6ab292b
+mortonip@mortonip:~/classes/csse290/Homework/Plumbing2/js-parsons > git checkout alternative-history-branch
+Switched to branch 'alternative-history-branch'
+mortonip@mortonip:~/classes/csse290/Homework/Plumbing2/js-parsons > git log
+mortonip@mortonip:~/classes/csse290/Homework/Plumbing2/js-parsons > git log | cat
+commit 2379944af83273a2a77fb0a037f2a8f87ac3fc9d
+Author: Ian Morton <jedipanda67@gmail.com>
+Date:   Mon Dec 14 19:49:07 2026 -0500
+
+    "alternative commit #3"
+
+commit ef6b1a81131a41d0eaddbcef9332cce8f6696593
+Author: Ian Morton <jedipanda67@gmail.com>
+Date:   Mon Dec 14 19:49:07 2026 -0500
+
+    "alternative commit #2"
+
+commit 4da1dd4fc4bc5228de472018dd48bfb1181c5455
+Author: Ian Morton <jedipanda67@gmail.com>
+Date:   Mon Dec 14 19:49:07 2026 -0500
+
+    "alternative commit initial"
+mortonip@mortonip:~/classes/csse290/Homework/Plumbing2/js-parsons > git cat-file -p 2379944af8
+tree e6ab292b8cb583d454f0e215311d15dfceb7bf33
+parent ef6b1a81131a41d0eaddbcef9332cce8f6696593
+author Ian Morton <jedipanda67@gmail.com> 1797295747 -0500
+committer Ian Morton <jedipanda67@gmail.com> 1797295747 -0500
+
+"alternative commit #3"
+mortonip@mortonip:~/classes/csse290/Homework/Plumbing2/js-parsons > git cat-file -p ef6b1a811
+tree cafd0d121d20251e1a60df8e4f4d99edb3d1840e
+parent 4da1dd4fc4bc5228de472018dd48bfb1181c5455
+author Ian Morton <jedipanda67@gmail.com> 1797295747 -0500
+committer Ian Morton <jedipanda67@gmail.com> 1797295747 -0500
+
+"alternative commit #2"
+mortonip@mortonip:~/classes/csse290/Homework/Plumbing2/js-parsons > git cat-file -p 4da1dd4fc
+tree 4a218e805a4bc6a18b288f14f3673d652cbd5530
+author Ian Morton <jedipanda67@gmail.com> 1797295747 -0500
+committer Ian Morton <jedipanda67@gmail.com> 1797295747 -0500
+
+"alternative commit initial"
+mortonip@mortonip:~/classes/csse290/Homework/Plumbing2/js-parsons > 
