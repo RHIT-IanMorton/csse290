@@ -6,6 +6,19 @@ permalink: /
 
 A course taught by Michael Hewner
 
+## usage
+Rename `ex_repo/dot-git` to `ex_repo/.git` to test in a sample repo:
+
+```bash
+mv ex_repo/dot-git ex_repo/.git
+```
+Copy `ex_repo` to keep a clean copy, or use `git restore ex_repo/` after use to clean up altered `ex_repo/.git`
+
+Ensure renamed back to `ex_repo/dot-git` when committing to preven git from being upset about nested repos, this will be done automatically with `git restore`.
+
+
+
+## Material
 All materials available in the github repo:
 
 https://github.com/hewner/csse290-git

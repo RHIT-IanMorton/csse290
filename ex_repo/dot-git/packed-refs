@@ -1,0 +1,9 @@
+# pack-refs with: peeled fully-peeled sorted 
+94acd70c60077791230cc251761ce7a4233299e7 refs/remotes/origin/codetranslations
+86ceafc30ada32e57952c82a482d520c300226e7 refs/remotes/origin/java
+283bb7370eb801b76868dcce10ae7b10fd06fdff refs/remotes/origin/logging-fixes
+790f46e09586172ddae39e8163883cce7e04da5c refs/remotes/origin/master
+b26fb428a35da66dd993f0783bf9aa2cf25eecda refs/remotes/origin/pre-docs
+f41fd538228806c3bd9b12f4967d9371a9415834 refs/remotes/origin/turtlet-grader
+ce0b906c7496d5407ad8320a7bfdf5295b00e62b refs/remotes/origin/vartest-feedback-fix
+316b761aff81072bd3f9e81afe6dc0060bbb17af refs/remotes/origin/visualize_indentation_in_execution_mode
